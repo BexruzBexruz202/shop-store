@@ -1,0 +1,44 @@
+.topbar {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+
+  .logo {
+    font-weight: bold;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+
+    li {
+      cursor: pointer;
+      transition: 0.3s;
+
+      &:hover {
+        color: #1e88e5;
+      }
+    }
+  }
+
+  .nav-actions {
+    display: flex;
+    gap: 15px;
+
+    input {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+  }
+}

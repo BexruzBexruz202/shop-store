@@ -1,0 +1,48 @@
+.chegirmalar {
+  margin-top: 60px;
+
+  h2 {
+    margin-bottom: 25px;
+  }
+
+  .chegirmalar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      transition: 0.3s;
+
+      &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .img {
+        height: 150px;
+        background: #f1f1f1;
+        border-radius: 10px;
+        margin-bottom: 15px;
+      }
+
+      .price {
+        margin: 10px 0;
+
+        .new {
+          color: #e53935;
+          font-weight: bold;
+          margin-right: 10px;
+        }
+
+        .old {
+          text-decoration: line-through;
+          color: #888;
+        }
+      }
+    }
+  }
+}
